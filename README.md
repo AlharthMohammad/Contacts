@@ -42,3 +42,4 @@ The project uses a SQL Server database named `ContactsDB`.
 
   ```csharp
   public static string ConnectionString = "Server=.;Database=ContactsDB;Integrated Security=True;";
+
